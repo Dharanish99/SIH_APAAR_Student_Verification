@@ -1,5 +1,7 @@
 # SetuTrace research repository
 
+[**Research index**](docs/RESEARCH_OVERVIEW.md)
+
 Research and design evidence for our SIH26263 student-record verification solution. This repository is intended to share the research behind the project; the runnable application lives in [SIH_Project_Prototype](https://github.com/Dharanish99/SIH_Project_Prototype).
 
 ## The problem we studied

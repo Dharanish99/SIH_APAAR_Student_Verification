@@ -1,3 +1,7 @@
-# Repository collaboration
+# SatuTrace research
 
-CI repeats application build/tests/formatting and research integrity checks. Research issue templates retain the original assignment workflow. The current submission consolidation targets main at the owner's request. Human ownership and source provenance are documented in [TEAM.md](../TEAM.md).
+[Repository overview](../README.md) · [Research index](../docs/RESEARCH_OVERVIEW.md)
+
+## Repository collaboration
+
+The [research workflow](workflows/ci.yml) runs `python tools/validate_research.py`. Research issues and peer reviews track evidence and open decisions. The [prototype repository](https://github.com/Dharanish99/SIH_Project_Prototype) contains the runnable application and its application checks. See [TEAM.md](../TEAM.md) for ownership and source provenance.

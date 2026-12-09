@@ -1,4 +1,4 @@
-# SetuTrace research repository
+# SatuTrace research repository
 
 [**Research index**](docs/RESEARCH_OVERVIEW.md)
 

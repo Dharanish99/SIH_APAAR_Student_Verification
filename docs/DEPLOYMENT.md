@@ -1,8 +1,8 @@
 # Deploy the synthetic demo on Vercel and Render
 
-Live demo: https://setutrace-sih.vercel.app with API https://setutrace-sih-api.onrender.com. The owner selected Render free hosting with DATA_DIR=/tmp/setutrace; records, sessions and issuer keys reset on restarts and deployments, and the service may sleep. The paid persistent Blueprint below is an optional upgrade, not the current configuration. All visitors who have the judge code can choose any demo persona and share one fictional dataset. A reset affects all viewers. Do not enter real student data. This is not production authentication.
+Live demo: https://setutrace-sih.vercel.app with API https://setutrace-sih-api.onrender.com. The owner selected Render free hosting with DATA_DIR=/tmp/setutrace; records, sessions and issuer keys reset on restarts and deployments, and the service may sleep. The paid persistent Blueprint below is an optional upgrade, not the current configuration. The public deployment opens directly to the workspace. Visitors can choose any demo persona and share one fictional dataset. A reset affects all viewers. Do not enter real student data. This is not production authentication.
 
-Vercel serves the built React app and a same-origin `/api/*` proxy. Render runs one Node 24 Express process with SQLite and the synthetic Ed25519 key on one persistent disk. The browser never needs a cross-site cookie or a public backend URL. Alternatively, Render can serve the complete app directly.
+Vercel serves the React app and proxies API requests to the Node 24 and SQLite backend on Render. The optional access-controlled Blueprint below uses a persistent disk. Render can also serve the complete app directly.
 
 ## 1. Prepare Render
 

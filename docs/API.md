@@ -14,7 +14,7 @@ Default request limits per IP/minute: API 1000, session creation 100, verificati
 |---|---|---|
 | GET `/health` | Public/local | Version, database type, schema version and synthetic mode; no student data |
 | GET `/capabilities` | Public/local | Upload/session limits and explicit simulated boundaries |
-| POST `/demo/session` | Public/local | `{role, tenant, recipient?, accessCode?}`; hosted first session requires the private judge code; creates synthetic session; roles operator/approver/student/verifier/regulator; tenants aster/river; recipients Northstar Skills/Meridian Careers |
+| POST `/demo/session` | Public/local | `{role, tenant, recipient?, accessCode?}`; a first session requires the judge code when the deployment enables it; creates synthetic session; roles operator/approver/student/verifier/regulator; tenants aster/river; recipients Northstar Skills/Meridian Careers |
 | GET `/session` | Session | Current session metadata and mutation token |
 | POST `/session/logout` | Session | Deletes the current token hash and clears cookie |
 | GET `/state` | Session | Role-filtered current workspace; students receive only their record; verifier receives permission metadata without assertion/claims; regulator receives aggregates |

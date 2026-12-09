@@ -17,7 +17,7 @@ Slide 3 of the team's submitted idea deck outlines source integration, validatio
 | Evidence | What to look for |
 |---|---|
 | [Prototype source and setup](https://github.com/Dharanish99/SIH_Project_Prototype) | Open the screenshot walkthrough or run the demo locally. The seeded correction changes the fictional CSE count from 7/6 to 6/6 while retaining the previous source revision. |
-| [Hosted prototype](https://setutrace-sih.vercel.app/) | The hosted workspace uses a privately shared judge code. The source repository holds the screenshots and local setup. |
+| [Hosted prototype](https://setutrace-sih.vercel.app/) | The hosted demo opens directly to the synthetic institution workspace. The source repository holds the screenshots and local setup. |
 | [Synthetic research reproduction](../research/dharanish/experiments/README.md) | The model experiment uses fictional records and records reproducible checks separately from application validation. See the [results](../research/dharanish/experiments/reproduction-results.json). |
 
 Submission references include the problem and proposed workflow on slides 1–2, the architecture on slide 3, and the team's research references on slide 6.

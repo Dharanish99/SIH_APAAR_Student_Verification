@@ -6,7 +6,7 @@
 |---|---|
 | [API](API.md) | Implemented internal routes, role and failure contracts |
 | [Testing](TESTING.md) | Executed application checks and boundaries |
-| [Submission pack](https://github.com/Dharanish99/SIH_Project_Prototype) | Judge-facing summary and demo |
+| [SIH submission](SIH_SUBMISSION.md) | Submitted technical approach and prototype evidence |
 | [Solution report](solution-report.md) | Recommended idea, alternatives, journeys, stack and evaluation |
 | [50,000-character project idea](project-idea-description.md) | Expanded, research-grounded idea description, prototype boundary and validation gates |
 | [Solution brief](solution-brief.md) | Short explanation for team discussion |

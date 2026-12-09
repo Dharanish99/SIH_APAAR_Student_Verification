@@ -1,5 +1,8 @@
-# SatuTrace research index
-This research companion records the team's student-verification problem framing, decision notes and synthetic research artifacts. The separate [SatuTrace prototype](https://github.com/Dharanish99/SIH_Project_Prototype) contains the runnable demonstration.
+# SetuTrace research index
+This research companion records the team's student-verification problem framing, decision notes and synthetic research artifacts. The separate [SetuTrace prototype](https://github.com/Dharanish99/SIH_Project_Prototype) contains the runnable demonstration.
+
+[SIH submission and technical approach](SIH_SUBMISSION.md)
+
 ## Reading order
 1. Review the [problem brief](problem-brief.md) and [requirements](requirements.md).
 2. Trace design choices in [decisions](decisions.md).
